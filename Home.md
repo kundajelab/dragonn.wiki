@@ -1,1 +1,1 @@
-This wiki hosts the Model Zoo and Simulation Zoo.
+This wiki hosts the [Model Zoo](https://github.com/kundajelab/dragonn/wiki/Model-Zoo) and [Simulation Zoo](https://github.com/kundajelab/dragonn/wiki/Simulation-Zoo), which will host user-contributed DragoNN models and simulations to promote progress and reproduce research.
